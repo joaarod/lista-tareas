@@ -1,0 +1,145 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #222222;
+  --color-acento: #0077ff;
+  --color-card: #f5f5f5;
+}
+
+.dark-mode {
+  --color-bg: #121212;
+  --color-text: #eeeeee;
+  --color-acento: #66aaff;
+  --color-card: #1e1e1e;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--color-card);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--color-acento);
+}
+
+#modo-btn {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+main {
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 3rem;
+  scroll-margin-top: 80px;
+}
+
+h2 {
+  color: var(--color-acento);
+}
+
+.proyectos-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.proyecto-card {
+  background-color: var(--color-card);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.proyecto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+button {
+  background-color: var(--color-acento);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #005fcc;
+}
+
+#form-status {
+  margin-top: 10px;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--color-card);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .proyectos-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

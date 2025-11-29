@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Rodriguez Joaquin</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+  <header>
+    <h1>Rodriguez Joaquin</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre Mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <button id="modo-btn">🌙</button>
+  </header>
+
+  <main>
+    <!-- Inicio -->
+    <section id="inicio">
+      <h2>Desarrollador Web Frontend</h2>
+      <p>Soy un apasionado por la programación y la creación de experiencias digitales únicas. Me encanta transformar ideas en código funcional y atractivo.</p>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi">
+      <h2>Sobre Mí</h2>
+      <p>Hola, soy un desarrollador web con experiencia en diseño y desarrollo de sitios modernos y responsivos. Me gusta aprender nuevas tecnologías y trabajar en proyectos creativos.</p>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git / GitHub</li>
+      </ul>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos">
+      <h2>Mis Proyectos</h2>
+      <div class="proyectos-container">
+        <article class="proyecto-card">
+          <img src="https://via.placeholder.com/300x200" alt="Proyecto 1">
+          <h3>Proyecto 1</h3>
+          <p>Una aplicación web moderna desarrollada con HTML, CSS y JavaScript.</p>
+          <a href="#" target="_blank">🔗 Código</a> |
+          <a href="#" target="_blank">💻 Demo</a>
+        </article>
+
+        <article class="proyecto-card">
+          <img src="https://via.placeholder.com/300x200" alt="Proyecto 2">
+          <h3>Proyecto 2</h3>
+          <p>Sitio web responsivo diseñado para mostrar contenido profesional.</p>
+          <a href="#" target="_blank">🔗 Código</a> |
+          <a href="#" target="_blank">💻 Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+
+      <form action="https://formspree.io/f/mldpqqpn" method="POST" id="contact-form">
+        <label for="nombre">Tu nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+
+        <label for="email">Tu email:</label>
+        <input type="email" id="email" name="email" placeholder="Email" required>
+
+        <label for="mensaje">Tu mensaje:</label>
+        <textarea id="mensaje" name="message" placeholder="Mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="form-status"></p>
+
+      <div class="redes">
+        <a href="https://www.linkedin.com/in/joaquinrodriguez06/" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/joaarod" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Rodriguez Joaquin</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
